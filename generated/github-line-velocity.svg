@@ -1,6 +1,6 @@
 <svg width="1000" height="730" viewBox="0 0 1000 730" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
 <title id="title">Miles Low GitHub activity, languages, and model usage</title>
-<desc id="desc">353 visible GitHub commit contributions out of 7232 total contributions. 5,840,812 code changes across 365 completed UTC days from 2025-11-28 through 2026-11-27. Language and model shares are separate breakdowns.</desc>
+<desc id="desc">359 visible GitHub commit contributions out of 7238 total contributions. 5,840,812 code changes across 365 completed UTC days from 2025-11-28 through 2026-11-27. Language and model shares are separate breakdowns.</desc>
 <style>
 text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #111; }
 .title { font-size: 26px; font-weight: 700; }
@@ -15,10 +15,10 @@ text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation M
 <text x="48" y="49" class="title" text-anchor="start">GitHub activity</text>
 <text x="48" y="76" class="tiny" text-anchor="start">Nov 28, 2025 – Nov 27, 2026 · 365 completed UTC days</text>
 <text x="48" y="117" class="small" text-anchor="start">Total contributions</text>
-<text x="48" y="151" class="value" text-anchor="start">7,232</text>
+<text x="48" y="151" class="value" text-anchor="start">7,238</text>
 <text x="48" y="174" class="tiny" text-anchor="start">6,871 private included</text>
 <text x="290" y="117" class="small" text-anchor="start">Visible commit contributions</text>
-<text x="290" y="151" class="value" text-anchor="start">353</text>
+<text x="290" y="151" class="value" text-anchor="start">359</text>
 <text x="290" y="174" class="tiny" text-anchor="start">Subset of total contributions</text>
 <text x="532" y="117" class="small" text-anchor="start">Active coding days</text>
 <text x="532" y="151" class="value" text-anchor="start">302</text>

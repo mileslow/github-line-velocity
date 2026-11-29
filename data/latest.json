@@ -1,6 +1,6 @@
 {
-  "active_days": 302,
-  "authored_commits": 10263,
+  "active_days": 303,
+  "authored_commits": 10268,
   "classified_languages": {
     "C": 840,
     "C/C++": 84,
@@ -8,16 +8,16 @@
     "Go": 34502,
     "HTML": 72333,
     "JavaScript": 85178,
-    "Other": 188580,
+    "Other": 188584,
     "Python": 26235,
-    "Rust": 21927,
+    "Rust": 25701,
     "SQL": 176188,
     "Shell": 10121,
     "TypeScript": 4118418,
     "YAML": 11331
   },
-  "code_lines_changed": 5840812,
-  "code_lines_observed": 5840812,
+  "code_lines_changed": 5844590,
+  "code_lines_observed": 5844590,
   "commit_detail_failures": 0,
   "commits_with_truncated_file_lists": 19,
   "coverage_baseline": {
@@ -187,7 +187,6 @@
     ]
   },
   "daily_lines_changed": {
-    "2025-11-28": 0,
     "2025-11-29": 1782,
     "2025-11-30": 1212,
     "2025-12-01": 1360,
@@ -551,15 +550,16 @@
     "2026-11-24": 5473,
     "2026-11-25": 2114,
     "2026-11-26": 0,
-    "2026-11-27": 0
+    "2026-11-27": 0,
+    "2026-11-28": 3778
   },
-  "end_date": "2026-11-27",
+  "end_date": "2026-11-28",
   "github_contributions": {
-    "commit_contributions": 359,
-    "end_date": "2026-11-27",
-    "restricted_contributions_count": 6871,
-    "start_date": "2025-11-28",
-    "total_contributions": 7238
+    "commit_contributions": 360,
+    "end_date": "2026-11-28",
+    "restricted_contributions_count": 6869,
+    "start_date": "2025-11-29",
+    "total_contributions": 7237
   },
   "historical_backfill": "uniform-prior-snapshot",
   "historical_backfill_applied_lines": 1811848,
@@ -573,15 +573,15 @@
     "Go": 34502,
     "HTML": 72333,
     "JavaScript": 103706,
-    "Other": 281124,
+    "Other": 281128,
     "Python": 600262,
-    "Rust": 21927,
+    "Rust": 25701,
     "SQL": 176188,
     "Shell": 66183,
     "TypeScript": 4192493,
     "YAML": 14546
   },
-  "last_successful_scan_at": "2026-11-28T22:48:46.885185+00:00",
+  "last_successful_scan_at": "2026-11-29T23:09:44.760929+00:00",
   "legacy_carry": {
     "authored_commits": 1993,
     "commits_with_truncated_file_lists": 19,
@@ -2259,6 +2259,15 @@
             "Rust": 1075
           },
           "truncated": 0
+        },
+        "2026-11-28": {
+          "commit_fingerprint": "ea19a34be2b36df69d8b4610e46a8cfb77303cc6ff972086f5df832b093baa8e",
+          "commits": 5,
+          "languages": {
+            "Other": 4,
+            "Rust": 3774
+          },
+          "truncated": 0
         }
       }
     },
@@ -3829,7 +3838,7 @@
     }
   },
   "scan_mode": "authenticated-partial",
-  "start_date": "2025-11-28",
+  "start_date": "2025-11-29",
   "username": "mileslow",
   "window_days": 365
 }

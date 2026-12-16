@@ -1,6 +1,6 @@
 {
   "active_days": 303,
-  "authored_commits": 10577,
+  "authored_commits": 10579,
   "classified_languages": {
     "C": 840,
     "C/C++": 84,
@@ -13,11 +13,11 @@
     "Rust": 51994,
     "SQL": 182975,
     "Shell": 10125,
-    "TypeScript": 4202503,
+    "TypeScript": 4202951,
     "YAML": 11429
   },
-  "code_lines_changed": 5923207,
-  "code_lines_observed": 5923207,
+  "code_lines_changed": 5923655,
+  "code_lines_observed": 5923655,
   "commit_detail_failures": 0,
   "commits_with_truncated_file_lists": 19,
   "coverage_baseline": {
@@ -552,15 +552,15 @@
     "2026-12-12": 107,
     "2026-12-13": 0,
     "2026-12-14": 1979,
-    "2026-12-15": 46737
+    "2026-12-15": 47185
   },
   "end_date": "2026-12-15",
   "github_contributions": {
     "commit_contributions": 423,
     "end_date": "2026-12-15",
-    "restricted_contributions_count": 7003,
+    "restricted_contributions_count": 7006,
     "start_date": "2025-12-16",
-    "total_contributions": 7435
+    "total_contributions": 7438
   },
   "historical_backfill": "uniform-prior-snapshot",
   "historical_backfill_applied_lines": 1811848,
@@ -579,10 +579,10 @@
     "Rust": 51994,
     "SQL": 182975,
     "Shell": 66187,
-    "TypeScript": 4276578,
+    "TypeScript": 4277026,
     "YAML": 14644
   },
-  "last_successful_scan_at": "2026-12-16T08:05:36.813458+00:00",
+  "last_successful_scan_at": "2026-12-16T23:27:00.754807+00:00",
   "legacy_carry": {
     "authored_commits": 1993,
     "commits_with_truncated_file_lists": 19,
@@ -2203,13 +2203,13 @@
           "truncated": 0
         },
         "2026-12-15": {
-          "commit_fingerprint": "38d85b77d5f8175c2d26af72ac65a67f445e93921c53d07816d4a69edede0d4b",
-          "commits": 38,
+          "commit_fingerprint": "57e44615d88dd667ff173a165d14a32e12e7da0312415e71d535655edb9de908",
+          "commits": 40,
           "languages": {
             "CSS": 58,
             "Other": 281,
             "SQL": 3192,
-            "TypeScript": 37699
+            "TypeScript": 38147
           },
           "truncated": 0
         }

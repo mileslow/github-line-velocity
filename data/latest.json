@@ -1,6 +1,6 @@
 {
   "active_days": 303,
-  "authored_commits": 10687,
+  "authored_commits": 10698,
   "classified_languages": {
     "C": 840,
     "C/C++": 84,
@@ -11,13 +11,13 @@
     "Other": 192287,
     "Python": 27187,
     "Rust": 68258,
-    "SQL": 187077,
+    "SQL": 187676,
     "Shell": 10163,
-    "TypeScript": 4233079,
+    "TypeScript": 4236983,
     "YAML": 11457
   },
-  "code_lines_changed": 5965444,
-  "code_lines_observed": 5965444,
+  "code_lines_changed": 5969684,
+  "code_lines_observed": 5969684,
   "commit_detail_failures": 0,
   "commits_with_truncated_file_lists": 19,
   "coverage_baseline": {
@@ -188,7 +188,6 @@
     ]
   },
   "daily_lines_changed": {
-    "2025-12-19": 263,
     "2025-12-20": 115,
     "2025-12-21": 0,
     "2025-12-22": 0,
@@ -552,15 +551,16 @@
     "2026-12-15": 47185,
     "2026-12-16": 3596,
     "2026-12-17": 20962,
-    "2026-12-18": 26028
+    "2026-12-18": 26028,
+    "2026-12-19": 4503
   },
-  "end_date": "2026-12-18",
+  "end_date": "2026-12-19",
   "github_contributions": {
-    "commit_contributions": 432,
-    "end_date": "2026-12-18",
-    "restricted_contributions_count": 7075,
-    "start_date": "2025-12-19",
-    "total_contributions": 7516
+    "commit_contributions": 433,
+    "end_date": "2026-12-19",
+    "restricted_contributions_count": 7071,
+    "start_date": "2025-12-20",
+    "total_contributions": 7513
   },
   "historical_backfill": "uniform-prior-snapshot",
   "historical_backfill_applied_lines": 1811848,
@@ -577,17 +577,16 @@
     "Other": 284831,
     "Python": 601214,
     "Rust": 68258,
-    "SQL": 187077,
+    "SQL": 187676,
     "Shell": 66225,
-    "TypeScript": 4307154,
+    "TypeScript": 4311058,
     "YAML": 14672
   },
-  "last_successful_scan_at": "2026-12-19T20:17:23.234609+00:00",
+  "last_successful_scan_at": "2026-12-20T20:35:28.253615+00:00",
   "legacy_carry": {
     "authored_commits": 1993,
     "commits_with_truncated_file_lists": 19,
     "daily_lines_changed": {
-      "2025-12-19": 263,
       "2025-12-20": 115,
       "2025-12-23": 19,
       "2025-12-27": 1765,
@@ -2236,6 +2235,15 @@
             "SQL": 1085,
             "Shell": 38,
             "TypeScript": 9385
+          },
+          "truncated": 0
+        },
+        "2026-12-19": {
+          "commit_fingerprint": "771a5b836734957e054006b7226491ff521674dba5c57d36c13ec840cf8faf99",
+          "commits": 11,
+          "languages": {
+            "SQL": 599,
+            "TypeScript": 3904
           },
           "truncated": 0
         }
@@ -4152,7 +4160,7 @@
     }
   },
   "scan_mode": "authenticated-partial",
-  "start_date": "2025-12-19",
+  "start_date": "2025-12-20",
   "username": "mileslow",
   "window_days": 365
 }

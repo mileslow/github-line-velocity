@@ -1,6 +1,6 @@
 {
   "active_days": 303,
-  "authored_commits": 10698,
+  "authored_commits": 10727,
   "classified_languages": {
     "C": 840,
     "C/C++": 84,
@@ -8,16 +8,16 @@
     "Go": 34502,
     "HTML": 72333,
     "JavaScript": 85178,
-    "Other": 192287,
+    "Other": 192320,
     "Python": 27187,
-    "Rust": 68258,
-    "SQL": 187676,
+    "Rust": 68318,
+    "SQL": 187827,
     "Shell": 10163,
-    "TypeScript": 4236983,
-    "YAML": 11457
+    "TypeScript": 4243433,
+    "YAML": 11462
   },
-  "code_lines_changed": 5969684,
-  "code_lines_observed": 5969684,
+  "code_lines_changed": 5976268,
+  "code_lines_observed": 5976268,
   "commit_detail_failures": 0,
   "commits_with_truncated_file_lists": 19,
   "coverage_baseline": {
@@ -188,7 +188,6 @@
     ]
   },
   "daily_lines_changed": {
-    "2025-12-20": 115,
     "2025-12-21": 0,
     "2025-12-22": 0,
     "2025-12-23": 19,
@@ -552,15 +551,16 @@
     "2026-12-16": 3596,
     "2026-12-17": 20962,
     "2026-12-18": 26028,
-    "2026-12-19": 4503
+    "2026-12-19": 4646,
+    "2026-12-20": 6556
   },
-  "end_date": "2026-12-19",
+  "end_date": "2026-12-20",
   "github_contributions": {
-    "commit_contributions": 433,
-    "end_date": "2026-12-19",
-    "restricted_contributions_count": 7071,
-    "start_date": "2025-12-20",
-    "total_contributions": 7513
+    "commit_contributions": 436,
+    "end_date": "2026-12-20",
+    "restricted_contributions_count": 7101,
+    "start_date": "2025-12-21",
+    "total_contributions": 7546
   },
   "historical_backfill": "uniform-prior-snapshot",
   "historical_backfill_applied_lines": 1811848,
@@ -574,20 +574,19 @@
     "Go": 34502,
     "HTML": 72333,
     "JavaScript": 103706,
-    "Other": 284831,
+    "Other": 284864,
     "Python": 601214,
-    "Rust": 68258,
-    "SQL": 187676,
+    "Rust": 68318,
+    "SQL": 187827,
     "Shell": 66225,
-    "TypeScript": 4311058,
-    "YAML": 14672
+    "TypeScript": 4317508,
+    "YAML": 14677
   },
-  "last_successful_scan_at": "2026-12-20T20:35:28.253615+00:00",
+  "last_successful_scan_at": "2026-12-21T23:35:54.149950+00:00",
   "legacy_carry": {
     "authored_commits": 1993,
     "commits_with_truncated_file_lists": 19,
     "daily_lines_changed": {
-      "2025-12-20": 115,
       "2025-12-23": 19,
       "2025-12-27": 1765,
       "2025-12-29": 425,
@@ -2239,11 +2238,22 @@
           "truncated": 0
         },
         "2026-12-19": {
-          "commit_fingerprint": "771a5b836734957e054006b7226491ff521674dba5c57d36c13ec840cf8faf99",
-          "commits": 11,
+          "commit_fingerprint": "f4f82b50a8f62d1ec6878ea7b087516a23e2ce91695e199f27e9e2d0315f8316",
+          "commits": 13,
           "languages": {
             "SQL": 599,
-            "TypeScript": 3904
+            "TypeScript": 4047
+          },
+          "truncated": 0
+        },
+        "2026-12-20": {
+          "commit_fingerprint": "0ad9746c3181fd1d2734e7b9cb282b073b91aec6dec4cdab0302bce17092a793",
+          "commits": 25,
+          "languages": {
+            "Other": 31,
+            "SQL": 151,
+            "TypeScript": 6307,
+            "YAML": 5
           },
           "truncated": 0
         }
@@ -2540,6 +2550,15 @@
           "languages": {
             "Other": 24,
             "Rust": 15496
+          },
+          "truncated": 0
+        },
+        "2026-12-20": {
+          "commit_fingerprint": "a359e20fd91e40d47f21f55e617025b122c10673793c06ddddedf0b8f8d65388",
+          "commits": 2,
+          "languages": {
+            "Other": 2,
+            "Rust": 60
           },
           "truncated": 0
         }
@@ -4160,7 +4179,7 @@
     }
   },
   "scan_mode": "authenticated-partial",
-  "start_date": "2025-12-20",
+  "start_date": "2025-12-21",
   "username": "mileslow",
   "window_days": 365
 }

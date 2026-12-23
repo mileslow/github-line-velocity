@@ -188,7 +188,6 @@
     ]
   },
   "daily_lines_changed": {
-    "2025-12-22": 0,
     "2025-12-23": 19,
     "2025-12-24": 0,
     "2025-12-25": 0,
@@ -552,14 +551,15 @@
     "2026-12-18": 26028,
     "2026-12-19": 4646,
     "2026-12-20": 6556,
-    "2026-12-21": 15255
+    "2026-12-21": 15255,
+    "2026-12-22": 0
   },
-  "end_date": "2026-12-21",
+  "end_date": "2026-12-22",
   "github_contributions": {
-    "commit_contributions": 440,
-    "end_date": "2026-12-21",
-    "restricted_contributions_count": 7123,
-    "start_date": "2025-12-22",
+    "commit_contributions": 441,
+    "end_date": "2026-12-22",
+    "restricted_contributions_count": 7122,
+    "start_date": "2025-12-23",
     "total_contributions": 7572
   },
   "historical_backfill": "uniform-prior-snapshot",
@@ -582,7 +582,7 @@
     "TypeScript": 4331621,
     "YAML": 14682
   },
-  "last_successful_scan_at": "2026-12-22T21:59:22.791619+00:00",
+  "last_successful_scan_at": "2026-12-23T21:57:28.013349+00:00",
   "legacy_carry": {
     "authored_commits": 1993,
     "commits_with_truncated_file_lists": 19,
@@ -4199,7 +4199,7 @@
     }
   },
   "scan_mode": "authenticated-partial",
-  "start_date": "2025-12-22",
+  "start_date": "2025-12-23",
   "username": "mileslow",
   "window_days": 365
 }

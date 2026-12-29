@@ -556,11 +556,11 @@
   },
   "end_date": "2026-12-28",
   "github_contributions": {
-    "commit_contributions": 446,
+    "commit_contributions": 447,
     "end_date": "2026-12-28",
     "restricted_contributions_count": 7132,
     "start_date": "2025-12-29",
-    "total_contributions": 7587
+    "total_contributions": 7588
   },
   "historical_backfill": "uniform-prior-snapshot",
   "historical_backfill_applied_lines": 1811848,
@@ -582,7 +582,7 @@
     "TypeScript": 4335625,
     "YAML": 14682
   },
-  "last_successful_scan_at": "2026-12-29T01:06:39.402319+00:00",
+  "last_successful_scan_at": "2026-12-29T22:43:40.818435+00:00",
   "legacy_carry": {
     "authored_commits": 1993,
     "commits_with_truncated_file_lists": 19,
